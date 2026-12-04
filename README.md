@@ -113,6 +113,7 @@ Please cite this repository as:
 + [Sponge Thread Reader](https://sponge.computer/tools/thread-reader) - Free web tool that unrolls an X (Twitter) thread from its link into one page you can copy as Markdown or save as a PDF. Also reads Threads, Bluesky and Hacker News threads. No signup.
 + [Caption Character Counter](https://bestlatestapps.com/tools/caption-counter/) - Free browser counter for characters, words, hashtags and mentions against the X (Twitter) post limit, with Instagram, TikTok, YouTube and LinkedIn limits side by side. Flags duplicate hashtags. No signup.
 + [X Media Downloader](https://spacedownloader.io) - Free web tool that downloads X (Twitter) videos in original quality, Spaces and broadcasts as MP3 (live Spaces are recorded as they air), GIFs as MP4 and full-size images. No account or X login.
++ [FontQuill](https://fontquill.com/) - Free Unicode text style generator for X posts, display names and bios. No signup.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
