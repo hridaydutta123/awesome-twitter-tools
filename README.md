@@ -113,6 +113,12 @@ Please cite this repository as:
 + [Sponge Thread Reader](https://sponge.computer/tools/thread-reader) - Free web tool that unrolls an X (Twitter) thread from its link into one page you can copy as Markdown or save as a PDF. Also reads Threads, Bluesky and Hacker News threads. No signup.
 + [Caption Character Counter](https://bestlatestapps.com/tools/caption-counter/) - Free browser counter for characters, words, hashtags and mentions against the X (Twitter) post limit, with Instagram, TikTok, YouTube and LinkedIn limits side by side. Flags duplicate hashtags. No signup.
 + [X Media Downloader](https://spacedownloader.io) - Free web tool that downloads X (Twitter) videos in original quality, Spaces and broadcasts as MP3 (live Spaces are recorded as they air), GIFs as MP4 and full-size images. No account or X login.
++ [X Shadowban Checker by NotPeople](https://notpeople.ai/x-shadowban-checker) - Free logged-out test for any public X (Twitter) account: search ban, reply deboost and reach throttle in one scan, with the signals behind each result. No login.
++ [Twitter Stats Checker by NotPeople](https://notpeople.ai/twitter-stats-checker) - Free public stats for any X account: average views and likes per post, engagement rate, posting frequency, best hours and account age. No login.
++ [X Advanced Search Builder by NotPeople](https://notpeople.ai/x-advanced-search) - Free form that turns words, accounts, minimum likes, dates and filters into an X search query and a link that opens the results on X. No login.
++ [Thread Maker by NotPeople](https://notpeople.ai/thread-maker) - Free browser tool that splits long text into an X thread, keeping every post under 280 by X's weighted count and never cutting a link. No login.
++ [X Account Checker by Celebex](https://celebex.notpeople.ai/tools/kol-checker) - Free check of an X account's last 40 posts: median views, share of sponsored posts and signs of bought engagement, before you pay for a post. No signup.
++ [Twitter Fake Follower Checker by Celebex](https://celebex.notpeople.ai/tools/fake-follower-checker) - Free check that compares real views per post with follower count and looks for bought likes on any public X account. No signup.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
