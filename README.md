@@ -114,6 +114,7 @@ Please cite this repository as:
 + [Caption Character Counter](https://bestlatestapps.com/tools/caption-counter/) - Free browser counter for characters, words, hashtags and mentions against the X (Twitter) post limit, with Instagram, TikTok, YouTube and LinkedIn limits side by side. Flags duplicate hashtags. No signup.
 + [X Media Downloader](https://spacedownloader.io) - Free web tool that downloads X (Twitter) videos in original quality, Spaces and broadcasts as MP3 (live Spaces are recorded as they air), GIFs as MP4 and full-size images. No account or X login.
 + [Groundsocial](https://groundsocial.dev/docs/mcp) - Read-only API and hosted MCP server for public X data: a post with its view count and top replies, profiles and recent timelines, in the shape of X API v2 objects, with one key that also covers Reddit, TikTok, YouTube and 70+ other platforms.
++ [Kling AI](https://kling.ai/) - Generative AI video and image studio with a hosted OAuth 2.1 MCP server (`https://kling.ai/mcp/plugin`) and open-source agent skills (`github.com/klingai/skills`) for creating 16:9 and 9:16 X (Twitter) launch videos, product demos and visual hooks from Claude Code, Cursor or the browser. Uses Kling credits.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
