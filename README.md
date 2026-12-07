@@ -133,6 +133,7 @@ Please cite this repository as:
 + [Easy for Twitter](https://chrome.google.com/webstore/detail/easy-for-twitter/lkbkfblojdaocdljndhaopfglpmboeki) - Twitter Lite for Chrome. Better then TweetDeck. Tweet to Web. Follow, Unfollow, Share, Download, Video, Like. Live Notifications.
 + [Twitter Media Downloader](https://chrome.google.com/webstore/detail/twitter-media-downloader/cblpjenafgeohmnjknfhpdbdljfkndig) - Download images/videos of user's media-timeline on Twitter.
 + [Remove Promotions for Twitter](https://chrome.google.com/webstore/detail/remove-promotions-for-twi/anbilhcdogbnkeohnkdmlkhegmahngod) - Remove promoted Trends, Accounts, & Tweets from the Twitter website.
++ [Emojery](https://chromewebstore.google.com/detail/emojery/nlkebphkgappggophjobchogdmdiaajd) - Adds emoji reactions beside the Like button on X posts and on other supported sites, with public counts anyone can recount.
 + [HashPlug - Add Twitter Search to Google](https://chrome.google.com/webstore/detail/hashplug-add-twitter-sear/hfbojcndmfkenfoiaengklhlociepkef) - A Twitter Extension for Chrome that adds Realtime Twitter search results into Google in an unobtrusive manner.
 + [Twitter detector](https://chrome.google.com/webstore/detail/twitter-detector-detect-t/papcdbgfejihdinhieggiamjnkclhkck) - This extension adds a twitter icon into the url / address bar when it finds all twitter accounts for the page its on.
 + [Twitter Volume Control](https://chrome.google.com/webstore/detail/twitter-volume-control/geeghoallaenmelpkedpgjpllljkfeap) - Adds a volume slider to twitter videos
