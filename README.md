@@ -63,6 +63,7 @@ Please cite this repository as:
 + [QuickTwit](https://quicktwit.com/) - A tool to show trends in topics, and the ones originating from selective twitter accounts
 + [t](https://github.com/sferik/t) - A command-line power tool for Twitter.
 + [TwiFlux](https://twiflux.com/) - Free browser-based Twitter/X utilities for downloading, converting, and exporting tweets and threads to formats like JSON, CSV, Markdown, HTML, PDF, and TXT, plus media download and search tools.
++ [SpokesX Video & Caption Specs Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) - Free browser-based preflight checker for X (Twitter), TikTok, Reels, and Shorts video aspect ratios, safe zones, bitrates, and WebVTT/SRT caption readability. No signup or file upload.
 + [twitter-followers](https://github.com/ConradIrwin/twitter-followers) - A tool to download all a user's twitter followers
 + [twitter-leaderboard](https://github.com/twitterdev/twitter-leaderboard) - Tool to do engagement-based scoring of Twitter usage based on lists of users
 + [twitter-tap](https://github.com/janezkranjc/twitter-tap) - A python tool for collecting tweets in mongoDB using the search API
