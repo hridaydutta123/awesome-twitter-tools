@@ -52,6 +52,7 @@ Please cite this repository as:
 + [LurkAPI](https://lurkapi.com/docs/twitter) - REST API and MCP server for public X (Twitter) data without an X developer account: one tweet with its likes, views and media, a profile with exact follower counts, and an account's recent tweets, as JSON. 1 credit a call, from $0.45 per 1,000 calls; 100 free credits to start.
 + [Social Fetch](https://www.socialfetch.dev) - Pay as you go API for public X (Twitter) profiles, posts and search results as JSON, with a hosted MCP server for AI agents. The same API also covers TikTok, Instagram, YouTube, Reddit and LinkedIn. 100 free credits on signup, no card.
 + [Twitee](https://twitee.co/twitter-video-downloader) - Free Twitter video downloader for public X posts. Paste a post URL to download Twitter video and GIF files without an account or sign-in.
++ [Blipbird](https://blipbird.com/) - Search public X posts and read timelines through a REST API. Test keys return synthetic data for checking integrations before making paid requests.
 + [Tweepy](https://github.com/tweepy/tweepy) - An easy-to-use Python library for accessing the Twitter API.
 + [Twython](https://github.com/ryanmcgrath/twython) - Actively maintained, pure Python wrapper for the Twitter API.
 + [TwitterAPI](https://github.com/geduldig/TwitterAPI) - Minimal python wrapper for Twitter's REST and Streaming APIs
