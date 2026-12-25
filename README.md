@@ -114,6 +114,7 @@ Please cite this repository as:
 + [Caption Character Counter](https://bestlatestapps.com/tools/caption-counter/) - Free browser counter for characters, words, hashtags and mentions against the X (Twitter) post limit, with Instagram, TikTok, YouTube and LinkedIn limits side by side. Flags duplicate hashtags. No signup.
 + [X Media Downloader](https://spacedownloader.io) - Free web tool that downloads X (Twitter) videos in original quality, Spaces and broadcasts as MP3 (live Spaces are recorded as they air), GIFs as MP4 and full-size images. No account or X login.
 + [Groundsocial](https://groundsocial.dev/docs/mcp) - Read-only API and hosted MCP server for public X data: a post with its view count and top replies, profiles and recent timelines, in the shape of X API v2 objects, with one key that also covers Reddit, TikTok, YouTube and 70+ other platforms.
++ [LeadsOnX](https://leadsonx.com) - Finds people on X (Twitter) who ask for a freelancer or an agency (video editing, thumbnails, design, websites, writing, social media, ads), checks every 5 minutes, and sends new leads to Telegram or email. Drafts a reply that you send yourself. No X login. 10 free leads, then from $10/month. REST API and MCP server.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
