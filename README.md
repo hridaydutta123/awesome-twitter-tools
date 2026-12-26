@@ -115,6 +115,8 @@ Please cite this repository as:
 + [X Media Downloader](https://spacedownloader.io) - Free web tool that downloads X (Twitter) videos in original quality, Spaces and broadcasts as MP3 (live Spaces are recorded as they air), GIFs as MP4 and full-size images. No account or X login.
 + [Groundsocial](https://groundsocial.dev/docs/mcp) - Read-only API and hosted MCP server for public X data: a post with its view count and top replies, profiles and recent timelines, in the shape of X API v2 objects, with one key that also covers Reddit, TikTok, YouTube and 70+ other platforms.
 
++ [Deleted Tweets Finder](https://deletedtweetsfinder.com/recover-deleted-tweets) - Browser-based archive lookup for public X (Twitter) posts that merges Wayback Machine CDX captures across `twitter.com`, `x.com`, and `mobile.twitter.com`, decodes Snowflake IDs to millisecond UTC timestamps, and checks live availability without an X login. Includes a free pre-scan, free unlocked sample report, and 1 free single-post URL recovery per day (open-source MIT companion: [x-snowflake-wayback-kit](https://github.com/liuyan-wjy/x-snowflake-wayback-kit)).
+
 <!-- Browser Extensions -->
 ## Browser Extensions
 
