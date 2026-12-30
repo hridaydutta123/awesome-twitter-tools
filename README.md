@@ -128,6 +128,7 @@ Please cite this repository as:
 + [SocialTap](https://socialtap.dev/apis/x/?ref=oss-awesome-twitter-tools) - API and hosted MCP server for public X data as JSON, without an X developer account: profiles, posts, replies, lists, communities, Spaces and video transcripts. The same key covers TikTok, Instagram, YouTube, Reddit and LinkedIn. Free credits on sign-up, then pay as you go.
 + [Chime Scheduler](https://schedule.getchime.co/?utm_source=gh-hridaydutta123-awesome-twitter-tools&utm_medium=directory&utm_campaign=scheduler_listings) - Schedule X (Twitter) posts, threads and polls from ChatGPT, Claude or any MCP app with no monthly fee, where Buffer charges $30 a month, Postiz $29 and Sprout Social $99 (list prices, 1 user, 5 channels, Dec 2026). X posts cost 5 cents, or 75 cents with a link; the 19 other networks, now including TikTok, Facebook Pages, Instagram and Threads, are free.
 + [XFeedAPI](https://xfeedapi.com/) - Retrieve the parent posts, direct replies and quotes around a public X post via REST. The hosted MCP server lets you search posts and read X List timelines.
++ [X Social Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/x-social-research-mcp) - Open-source local MCP server for Claude, Cursor, Codex and other MCP clients that searches X posts and reads public profiles and threads. Install with `npx -y @openanysi/x-social-research-mcp`; data calls are pay-per-call with an OpenAny API key.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
