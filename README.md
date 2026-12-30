@@ -147,6 +147,7 @@ Please cite this repository as:
 + [YouMind](https://youmind.com/x) - AI learning and creation workspace to research, script, and organize X (Twitter) posts and threads, and work for TikTok, Instagram, LinkedIn, YouTube and Threads.
 + [XPilot](https://xpilot.one/en/) - Compare X posts by total views and average views per hour, build advanced searches, and check post length in your browser.
 + [X (Twitter) Character Counter by Findly.tools](https://findly.tools/free-tools/twitter-character-counter) - Free browser counter that counts a post the way X does (each link 23, each emoji 2), checks the same text against Bluesky, Mastodon, Threads and LinkedIn limits, and splits a long post into a thread. No sign-up.
++ [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/social?utm_source=awesome-twitter-tools&utm_medium=integration) - Search public posts and get profiles and replies as structured data via API, CLI or MCP. Use Firecrawl Scrape to read pages linked from posts.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
