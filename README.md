@@ -131,6 +131,8 @@ Please cite this repository as:
 + [XFeedAPI](https://xfeedapi.com/) - Retrieve the parent posts, direct replies and quotes around a public X post via REST. The hosted MCP server lets you search posts and read X List timelines.
 + [X Social Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/x-social-research-mcp) - Open-source local MCP server for Claude, Cursor, Codex and other MCP clients that searches X posts and reads public profiles and threads. Install with `npx -y @openanysi/x-social-research-mcp`; data calls are pay-per-call with an OpenAny API key.
 
++ [Deleted Tweets Finder](https://deletedtweetsfinder.com/recover-deleted-tweets) - Browser-based archive lookup for public X (Twitter) posts that merges Wayback Machine CDX captures across `twitter.com`, `x.com`, and `mobile.twitter.com`, decodes Snowflake IDs to millisecond UTC timestamps, and checks live availability without an X login. Includes a free pre-scan, free unlocked sample report, and 1 free single-post URL recovery per day (open-source MIT companion: [x-snowflake-wayback-kit](https://github.com/liuyan-wjy/x-snowflake-wayback-kit)).
+
 <!-- Browser Extensions -->
 ## Browser Extensions
 
