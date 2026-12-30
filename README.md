@@ -124,6 +124,7 @@ Please cite this repository as:
 + [SocialMCP](https://getsocialmcp.com) - Let your AI agent (Claude, ChatGPT, Cursor and others) write, schedule and publish X posts and threads, plus LinkedIn posts, on one calendar over a hosted MCP server. No X developer app needed; SDKs, CLI and n8n node. Free plan.
 + [Kreatix](https://kreatix.cc) - Schedule X (Twitter) posts for many accounts at once, each with its own caption and time, alongside Instagram, TikTok, YouTube, Facebook, LinkedIn and Pinterest, with a REST API and a hosted MCP server for AI agents. Paid, from $13/month (X capped at 150 posts/month on Starter), 7-day trial.
 + [Surfolks](https://surfolks.com) - Follow up to 50 people on X and LinkedIn and read their public posts in one focused feed. Read-only: it never posts, follows or sends messages from your account.
++ [PostWharf](https://postwharf.com) - Publish and schedule posts to X from a REST API, a CLI or a hosted MCP server, and send the same post to Instagram, TikTok, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram. Returns a delivery receipt for each network: published, retrying or failed, with the reason. Free plan with 20 posts a month, no card; paid plans from $15/month.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
