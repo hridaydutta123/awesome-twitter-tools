@@ -123,6 +123,7 @@ Please cite this repository as:
 + [Twitter Fake Follower Checker by Celebex](https://celebex.notpeople.ai/tools/fake-follower-checker) - Free check that compares real views per post with follower count and looks for bought likes on any public X account. No signup.
 + [SocialMCP](https://getsocialmcp.com) - Let your AI agent (Claude, ChatGPT, Cursor and others) write, schedule and publish X posts and threads, plus LinkedIn posts, on one calendar over a hosted MCP server. No X developer app needed; SDKs, CLI and n8n node. Free plan.
 + [Kreatix](https://kreatix.cc) - Schedule X (Twitter) posts for many accounts at once, each with its own caption and time, alongside Instagram, TikTok, YouTube, Facebook, LinkedIn and Pinterest, with a REST API and a hosted MCP server for AI agents. Paid, from $13/month (X capped at 150 posts/month on Starter), 7-day trial.
++ [Surfolks](https://surfolks.com) - Follow up to 50 people on X and LinkedIn and read their public posts in one focused feed. Read-only: it never posts, follows or sends messages from your account.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
