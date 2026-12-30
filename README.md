@@ -127,6 +127,7 @@ Please cite this repository as:
 + [PostWharf](https://postwharf.com) - Publish and schedule posts to X from a REST API, a CLI or a hosted MCP server, and send the same post to Instagram, TikTok, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram. Returns a delivery receipt for each network: published, retrying or failed, with the reason. Free plan with 20 posts a month, no card; paid plans from $15/month.
 + [SocialTap](https://socialtap.dev/apis/x/?ref=oss-awesome-twitter-tools) - API and hosted MCP server for public X data as JSON, without an X developer account: profiles, posts, replies, lists, communities, Spaces and video transcripts. The same key covers TikTok, Instagram, YouTube, Reddit and LinkedIn. Free credits on sign-up, then pay as you go.
 + [Chime Scheduler](https://schedule.getchime.co/?utm_source=gh-hridaydutta123-awesome-twitter-tools&utm_medium=directory&utm_campaign=scheduler_listings) - Schedule X (Twitter) posts, threads and polls from ChatGPT, Claude or any MCP app with no monthly fee, where Buffer charges $30 a month, Postiz $29 and Sprout Social $99 (list prices, 1 user, 5 channels, Dec 2026). X posts cost 5 cents, or 75 cents with a link; the 19 other networks, now including TikTok, Facebook Pages, Instagram and Threads, are free.
++ [XFeedAPI](https://xfeedapi.com/) - Retrieve the parent posts, direct replies and quotes around a public X post via REST. The hosted MCP server lets you search posts and read X List timelines.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
