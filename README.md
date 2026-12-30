@@ -149,6 +149,7 @@ Please cite this repository as:
 + [Creel](https://chromewebstore.google.com/detail/beildllmkhjnebibpaenchhkoalacgkk?utm_source=awesome-twitter-tools&utm_medium=directory&utm_campaign=listing) - Exports your X bookmarks with folders, likes, posts, followers and lists to CSV, Excel and JSON, locally in your browser. Free up to 1,000 records per export; paid plans are one-time.
 + [Social Media Bot](https://www.pelock.com/products/social-media-bot) - Automate likes/unlikes, follows/unfollows, reposts/unreposts, bookmarking on X. Highly customizable, localized in 45 languages. Compatible with Chrome, Firefox, Edge.
 + [STOP SLOP](https://chromewebstore.google.com/detail/stop-slop/nhcffcobenbolefgdokapilaneemenbg?utm_source=awesome-twitter-tools&utm_medium=directory&utm_campaign=listing) - Tags likely AI-written posts on X, LinkedIn and Reddit by certainty and lets you review, mark, collapse or hide them as you scroll. Local checks plus 5,000 free cloud checks a month; no signup.
++ [saves](https://usesaves.com) - AI bookmark manager for X bookmarks, Instagram saved posts and TikTok favorites. The Chrome extension imports your saves, sorts them into folders with summaries and tags, and makes them searchable by your AI agent over MCP. 10 saves free, then $4/month.
 
 <!-- Research Papers -->
 ## Research Papers
