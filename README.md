@@ -125,6 +125,7 @@ Please cite this repository as:
 + [Kreatix](https://kreatix.cc) - Schedule X (Twitter) posts for many accounts at once, each with its own caption and time, alongside Instagram, TikTok, YouTube, Facebook, LinkedIn and Pinterest, with a REST API and a hosted MCP server for AI agents. Paid, from $13/month (X capped at 150 posts/month on Starter), 7-day trial.
 + [Surfolks](https://surfolks.com) - Follow up to 50 people on X and LinkedIn and read their public posts in one focused feed. Read-only: it never posts, follows or sends messages from your account.
 + [PostWharf](https://postwharf.com) - Publish and schedule posts to X from a REST API, a CLI or a hosted MCP server, and send the same post to Instagram, TikTok, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram. Returns a delivery receipt for each network: published, retrying or failed, with the reason. Free plan with 20 posts a month, no card; paid plans from $15/month.
++ [SocialTap](https://socialtap.dev/apis/x/?ref=oss-awesome-twitter-tools) - API and hosted MCP server for public X data as JSON, without an X developer account: profiles, posts, replies, lists, communities, Spaces and video transcripts. The same key covers TikTok, Instagram, YouTube, Reddit and LinkedIn. Free credits on sign-up, then pay as you go.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
