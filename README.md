@@ -146,6 +146,7 @@ Please cite this repository as:
 + [TimelineDeck](https://github.com/htanaka1234/TimelineDeck) - Open-source (MIT) desktop client that tiles X's official web timelines, with multiple accounts, decks and windows, and word, region and language filters per tile. Alpha for Windows, with macOS and Linux previews.
 + [YouMind](https://youmind.com/x) - AI learning and creation workspace to research, script, and organize X (Twitter) posts and threads, and work for TikTok, Instagram, LinkedIn, YouTube and Threads.
 + [XPilot](https://xpilot.one/en/) - Compare X posts by total views and average views per hour, build advanced searches, and check post length in your browser.
++ [X (Twitter) Character Counter by Findly.tools](https://findly.tools/free-tools/twitter-character-counter) - Free browser counter that counts a post the way X does (each link 23, each emoji 2), checks the same text against Bluesky, Mastodon, Threads and LinkedIn limits, and splits a long post into a thread. No sign-up.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
