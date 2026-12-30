@@ -56,6 +56,7 @@ Please cite this repository as:
 + [Desearch](https://www.desearch.ai/twitter-api?utm_source=awesome-twitter-tools&utm_medium=referral&utm_campaign=listing) - Search APIs for developers and AI agents. X Search finds posts by keyword, user and date, plus replies, retweeters and trends; Search returns ranked web pages; People Search and Company Search find people and companies that match a description.
 + [Twitee](https://twitee.co/twitter-video-downloader) - Free Twitter video downloader for public X posts. Paste a post URL to download Twitter video and GIF files without an account or sign-in.
 + [Blipbird](https://blipbird.com/) - Search public X posts and read timelines through a REST API. Test keys return synthetic data for checking integrations before making paid requests.
++ [TwitterGIF](https://twittergif.com/twitter-gif-downloader) - Save the MP4 from a public X post or convert it to an animated GIF in the browser. Five free GIF conversions per day.
 + [Tweepy](https://github.com/tweepy/tweepy) - An easy-to-use Python library for accessing the Twitter API.
 + [Twython](https://github.com/ryanmcgrath/twython) - Actively maintained, pure Python wrapper for the Twitter API.
 + [TwitterAPI](https://github.com/geduldig/TwitterAPI) - Minimal python wrapper for Twitter's REST and Streaming APIs
