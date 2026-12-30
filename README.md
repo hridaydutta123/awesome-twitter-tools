@@ -121,6 +121,7 @@ Please cite this repository as:
 + [Thread Maker by NotPeople](https://notpeople.ai/thread-maker) - Free browser tool that splits long text into an X thread, keeping every post under 280 by X's weighted count and never cutting a link. No login.
 + [X Account Checker by Celebex](https://celebex.notpeople.ai/tools/kol-checker) - Free check of an X account's last 40 posts: median views, share of sponsored posts and signs of bought engagement, before you pay for a post. No signup.
 + [Twitter Fake Follower Checker by Celebex](https://celebex.notpeople.ai/tools/fake-follower-checker) - Free check that compares real views per post with follower count and looks for bought likes on any public X account. No signup.
++ [SocialMCP](https://getsocialmcp.com) - Let your AI agent (Claude, ChatGPT, Cursor and others) write, schedule and publish X posts and threads, plus LinkedIn posts, on one calendar over a hosted MCP server. No X developer app needed; SDKs, CLI and n8n node. Free plan.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
