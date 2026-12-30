@@ -102,6 +102,7 @@ Please cite this repository as:
 + [XChat Groups Directory](https://xchat.directory/groups) - Free, community-submitted directory of public XChat (X Chat) group links, sorted by topic. No sign-up needed to browse, and anyone can submit a group.
 + [Social SDK](https://github.com/opencoredev/social-sdk) - Typed TypeScript client for posting and reading on X (Twitter) and other social platforms, with direct integrations and optional managed backends.
 + [X (Twitter) Font Generator by JuzPost](https://www.juzpost.com/tools/x-font-generator) - Free tool that turns text into bold, italic, cursive and fancy Unicode styles that paste into X posts, bios and display names, with a live counter for the 280-character post limit. No signup.
++ [CopyStage](https://copystage.com/tools/) - Check weighted X post length and turn a headline and three takeaways into a 1080 × 1440 PNG card in the browser.
 + [X (Twitter) Character Counter by JuzPost](https://www.juzpost.com/tools/x-character-counter) - Free 280-limit counter that uses X's weighted rules: every link counts as 23 characters and every emoji as 2. No signup.
 + [X Media Checker by JuzPost](https://www.juzpost.com/tools/x-media-checker) - Free browser check of a photo or video's real file type, size, dimensions and duration against X's upload limits before you post. Nothing is uploaded.
 + [X (Twitter) Photo Resizer by JuzPost](https://www.juzpost.com/tools/x-photo-resizer) - Free in-browser resizer for exact X sizes: 1500x500 header, 400x400 profile photo and 16:9 post images.
