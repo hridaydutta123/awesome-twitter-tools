@@ -142,6 +142,7 @@ Please cite this repository as:
 + [Moot Thread Splitter](https://moot.fyi/tools/thread-splitter) - Split a draft into an X thread, compare breaks on Bluesky and Threads, then copy individual posts or download the thread as text. Runs in the browser without a login.
 + [LeadsOnX](https://leadsonx.com) - Finds people on X (Twitter) who ask for a freelancer or an agency (video editing, thumbnails, design, websites, writing, social media, ads), checks every 5 minutes, and sends new leads to Telegram or email. Drafts a reply that you send yourself. No X login. 10 free leads, then from $10/month. REST API and MCP server.
 + [TimelineDeck](https://github.com/htanaka1234/TimelineDeck) - Open-source (MIT) desktop client that tiles X's official web timelines, with multiple accounts, decks and windows, and word, region and language filters per tile. Alpha for Windows, with macOS and Linux previews.
++ [YouMind](https://youmind.com/x) - AI learning and creation workspace to research, script, and organize X (Twitter) posts and threads, and work for TikTok, Instagram, LinkedIn, YouTube and Threads.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
